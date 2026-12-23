@@ -331,14 +331,26 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .gate div{display:flex;gap:12px;justify-content:center}
 .gate button{min-width:92px;min-height:60px;border-radius:20px;background:#fff;border:3px solid var(--accent);border-bottom-width:7px;font-family:var(--jua);font-size:26px}
 
-/* ── 세로로 들면 '돌려 주세요'(아빠 보기만 세로로도 열림) ── */
+/* ── 세로로 들면 '돌려 주세요'(아빠가 폰으로 보는 아빠 보기·아빠랑 읽기·5분 확인은 세로로도 열림) ── */
 .turn{display:none}
 @media (orientation:portrait){
+ html{font-size:min(calc(100vw/42),calc(100vh/84))}
  .turn{position:fixed;inset:0;z-index:9;background:var(--wall);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;font-family:var(--jua);font-size:30px}
  .turn>img{height:180px}
- .turn .pill{font-family:var(--pre)}.turn .pill img{height:32px;margin:0}
- [data-screen=dad].on~.turn{display:none}
- [data-screen=dad] .say{display:none}
+ .turn .pill{font-family:var(--pre);min-width:180px}.turn .pill img{height:32px;margin:0}
+ [data-screen=dad].on~.turn,[data-screen=dadread].on~.turn{display:none}
+ .top .say{display:none}
+ .rd{left:1.6rem;right:1.6rem;top:1.6rem;bottom:2.4rem;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:2.4rem}
+ .paperbox{padding:1.6rem 2rem}
+ .story{font-size:max(17px,2.3rem)}
+ .drtop{flex:none;padding:1.6rem}
+ .drtop.im{flex-direction:row;text-align:left}
+ .drtop.im .drdots{justify-content:flex-start}
+ .drtop.im>img{flex:none;width:12rem}
+ .tellme img{height:24rem}
+ .qcard{left:1.2rem;right:1.2rem;top:1.2rem;bottom:1.6rem;padding:2rem 2rem 0}
+ .qcard h2 small{display:block;margin:.4rem 0 0}
+ .dadin section{padding:18px 16px}
 }
 /* 낮은 화면(높이 500 아래): 말 줄이기 */
 @media (orientation:landscape) and (max-height:500px){
