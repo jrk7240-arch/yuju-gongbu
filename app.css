@@ -16,7 +16,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .screen{display:none;position:fixed;inset:0;overflow:hidden}
 .screen.on{display:block}
 
-/* ── 단추 ── */
+
 .yel{background:var(--yel);font-family:var(--jua);border-radius:99rem;box-shadow:0 .55rem 0 var(--yeld);transition:transform .08s,box-shadow .08s}
 .yel:active{transform:translateY(.4rem);box-shadow:0 .1rem 0 var(--yeld)}
 .yel:disabled{opacity:.45;box-shadow:none}
@@ -26,12 +26,12 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .pill img{height:3.8rem;margin-left:-.8rem}
 .go{min-width:23rem;height:max(52px,8.6rem);padding:0 3rem;font-size:max(24px,4rem);white-space:nowrap;flex:none}
 
-/* ── 가게 그림(화면 가득). 아주 넓은 화면은 왼쪽 벽·바닥을 늘여 잇는다 ── */
+
 .shop{position:absolute;right:0;bottom:0;width:max(100vw,157.2vh);aspect-ratio:1188/756}
 .shop>img{width:100%;height:100%}
 @media (min-aspect-ratio:21/10){.shop{width:196vh}.shop::before{content:"";position:absolute;right:99.8%;bottom:0;width:100vw;height:100%;background:url(img/home.jpg) 0 0/6000vw 100%}}
 
-/* ── 첫 화면 ── */
+
 #h1{position:absolute;left:4rem;top:3.4rem;font-size:max(26px,5rem);line-height:1.15;z-index:3}
 #h1 small{display:block;font:700 max(16px,2.1rem) var(--pre);color:#4B6A59;margin-top:.6rem}
 .card{position:absolute;right:13.2rem;top:2.4rem;z-index:4;display:flex;align-items:center;gap:1.4rem;text-align:left;background:var(--cream);border-radius:1.4rem;padding:1rem 2rem 1rem 1.4rem;min-height:52px;box-shadow:0 .4rem 0 var(--shade);transform:rotate(-1.5deg)}
@@ -62,7 +62,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .foot .pill .r{height:4.4rem}
 #start.over{background:#fff;box-shadow:0 .4rem 0 var(--shade);font-size:max(20px,3rem);height:max(50px,7rem);min-width:18rem}
 
-/* ── 문제 화면 ── */
+
 .top{position:absolute;left:2.2rem;right:2.2rem;top:1.6rem;height:max(48px,5rem);display:flex;align-items:center;gap:1.4rem;z-index:5}
 .top h2{font-size:max(22px,3rem);white-space:nowrap}
 .top .say{margin-left:auto;font-weight:600;font-size:max(16px,1.8rem);text-align:right}
@@ -75,7 +75,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .paws .n{font-size:max(16px,1.8rem);color:#4B6A59;white-space:nowrap}
 .body{position:absolute;left:0;right:0;top:calc(1.6rem + max(48px,5rem));bottom:0}
 [data-screen=game]:not(.shopon) #g-shop{display:none}
-/* 벽만 있는 화면(읽기·듣기·차례·큰 그림): 가게 그림의 왼쪽 벽과 바닥을 크게 */
+
 [data-screen=game]:not(.shopon),[data-screen=dadread]{background:url(img/home.jpg) 0 calc(100% + 26rem)/220% auto no-repeat var(--wall)}
 [data-screen=game].paper{background:#FDF5E2}
 [data-screen=game].paper::before{content:"";position:absolute;inset:.9rem;border:.55rem solid #F6C3CB;border-radius:2.6rem}
@@ -83,7 +83,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .bub{position:absolute;left:58.4%;top:29.4%;background:#fff;border-radius:2.4rem;padding:1.3rem 2.4rem;font-family:var(--jua);font-size:max(18px,2.9rem);line-height:1.25;white-space:pre;box-shadow:0 .3rem 0 rgba(120,80,60,.18)}
 .bub::after{content:"";position:absolute;left:62%;bottom:-1.9rem;border:1.1rem solid transparent;border-top-color:#fff;border-left-color:#fff}
 
-/* 셈 */
+
 .mq{position:absolute;left:5rem;top:1.4rem;bottom:2rem;width:60rem;display:flex;flex-direction:column;gap:1.4rem}
 .mq.wide{width:auto;right:5rem;display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:0 4rem}
 .qz{flex:1;min-height:0;display:flex;flex-direction:column;gap:1.2rem}
@@ -109,6 +109,14 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .tray .tx{position:absolute;inset:0;display:grid;place-items:center;font-weight:700;font-size:max(16px,1.9rem);color:var(--deep)}
 .tray.ten .cells{inset:0;border-width:.3rem;border-radius:.8rem;box-shadow:none}
 .tray.ten .tx{font-family:var(--jua);font-weight:400;font-size:max(17px,calc(var(--u)*.42));color:var(--wood)}
+.tt.two{flex-direction:column;gap:.4rem}
+.tt.two .expr.pad1{font-size:max(28px,6rem);line-height:1.2}
+.tray.ten.on .cells{background:#FFE08A}
+.tray.can{cursor:pointer}
+.tray.can:active .cells{transform:scale(.94)}
+.tray.pop{animation:tagpop .5s ease-out}
+@keyframes tagpop{0%{transform:translateX(3rem) scale(1.5);opacity:0}100%{transform:none;opacity:1}}
+.expr u{text-decoration-thickness:.5rem;text-underline-offset:.9rem;text-decoration-color:var(--accent)}
 .tray.dim,.ap.dim{opacity:.3}
 .lb{position:absolute;font-family:var(--jua);font-weight:400;font-size:max(18px,calc(var(--u)*.4));line-height:1.1;white-space:nowrap}
 .lb.b{left:0;right:0;top:calc(100% + max(.9rem,var(--u)*.14));text-align:center}
@@ -134,7 +142,8 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .ans.num [data-a]{font-family:var(--jua);font-size:max(28px,5rem);line-height:1}
 .ans.num.big{height:34rem;margin:auto 0}
 .ans.num.big [data-a]{font-size:11rem;border-radius:3rem}
-/* 숫자판 */
+.ans.num.big.d3 [data-a]{font-size:8.2rem}
+
 .disp{display:inline-grid;place-items:center;min-width:1.9em;height:1.35em;padding:0 .2em;border-radius:1.6rem;background:#fff;border:.4rem solid var(--yel);vertical-align:middle}
 .disp.ok{border-color:#3B9A58;background:#D9F2DD}
 .disp.bad{border-color:#B9B2AC;background:#EFEBE6;color:var(--sub)}
@@ -160,10 +169,13 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .tbl{border-collapse:separate;border-spacing:0;width:100%;text-align:center;border:.5rem solid var(--wood);border-radius:1.4rem;background:var(--cream);overflow:hidden;box-shadow:0 .8rem 0 var(--woodd)}
 .tbl th{font-weight:800;font-size:max(16px,1.9rem);padding:1rem .2rem;background:#F4E1C2;line-height:1.25}
 .tbl td{font-family:var(--jua);font-size:max(34px,7rem);line-height:1.2;padding:1.2rem 0}
+.duo.d3{grid-template-columns:minmax(0,1.15fr) minmax(0,1.6fr)}
+.tbl.t3{table-layout:fixed}
+.tbl.t3 td{font-size:max(30px,6rem)}
 .tbl td+td,.tbl th+th{border-left:.2rem solid #DDBF95}
 .wide .padw>.disp{align-self:stretch;height:max(52px,9rem);min-width:0}
 
-/* 이렇게 풀어요 */
+
 .exw{position:absolute;left:11rem;right:11rem;top:1rem;bottom:3.2rem;display:flex;flex-direction:column;gap:1.6rem}
 .exw .expr{text-align:center;font-size:max(28px,5.4rem);letter-spacing:.03em}
 .exw .expr.w{font-family:var(--jua);font-size:max(22px,3.6rem);letter-spacing:0;line-height:1.5}
@@ -176,7 +188,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .tell .pill{min-height:max(48px,7rem)}
 .tell .yel{height:max(50px,8.4rem);padding:0 3.4rem;font-size:max(20px,3.2rem);flex:none}
 
-/* 읽기 */
+
 .rd{position:absolute;left:5rem;right:5rem;top:2.4rem;bottom:4rem;display:grid;grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);gap:4rem}
 .paperbox{background:var(--cream);border:.5rem solid var(--wood);border-radius:1.8rem;box-shadow:0 .8rem 0 var(--woodd);padding:2rem 3.4rem;display:flex;flex-direction:column;justify-content:center;gap:1.4rem;min-height:0;overflow:hidden}
 .story{font-weight:600;font-size:max(17px,3.3rem);line-height:1.72}
@@ -196,7 +208,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .ans.txt .say{box-shadow:0 0 0 .6rem var(--yel)}
 .side.wait .q,.side.wait .ans{opacity:.4;pointer-events:none}
 
-/* 듣기 */
+
 .lq{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:1.6rem;min-height:0}
 .lcat{flex:1;min-height:0;aspect-ratio:1.2;object-fit:cover;margin-top:-3rem;-webkit-mask:radial-gradient(closest-side,#000 62%,transparent 98%);mask:radial-gradient(closest-side,#000 62%,transparent 98%)}
 .lplay{flex:none;display:flex;align-items:center;justify-content:center;gap:1.2rem;height:max(52px,8.2rem);padding:0 3.6rem 0 2.4rem;font-size:max(22px,3.4rem);white-space:nowrap}
@@ -204,7 +216,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .lhint{flex:none;font-weight:700;font-size:max(16px,2rem);color:#4B6A59;text-align:center;line-height:1.4}
 .lq .note{align-self:stretch}
 
-/* 그림 차례 */
+
 .sq{--ch:min(100%,49rem);position:absolute;left:5rem;right:5rem;top:2rem;bottom:3rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3rem}
 .sq.rdm,.sq.told{--ch:min(100%,43rem)}
 .sqs{display:flex;flex-direction:column;justify-content:center;gap:1.8rem;min-height:0;min-width:0}
@@ -221,7 +233,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .sp .cp{position:absolute;left:0;right:0;bottom:0;padding:.8rem .4rem;background:rgba(255,255,255,.95);font-weight:800;font-size:max(16px,2.1rem);text-align:center;color:var(--ink)}
 .sqs .yel.okb{height:max(50px,7.4rem);font-size:max(22px,3.2rem);flex:none}
 
-/* ── 한 판 끝 ── */
+
 .fin{position:absolute;left:5rem;top:5rem;bottom:4rem;width:62rem;display:flex;flex-direction:column;z-index:3}
 .fin h1{font-size:max(34px,8rem);line-height:1.1}
 .finmid{flex:0 1 auto;min-height:0;margin-top:4rem;display:flex;align-items:center;gap:3.4rem}
@@ -234,7 +246,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .finrow .go{min-width:0;font-size:max(20px,3.2rem);height:max(52px,7.6rem)}
 .finrow .pill{min-height:max(50px,6.4rem)}
 
-/* ── 도장판 ── */
+
 .desk{position:absolute;left:50%;top:50%;width:max(100vw,157.2vh);aspect-ratio:1188/756;transform:translate(-50%,-50%);container-type:inline-size;background:#EDC997}
 .desk>img{width:100%;height:100%}
 .cardin{position:absolute;left:18.6%;top:17.6%;width:76.4%;height:60%;transform:rotate(-4.6deg);display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:2.6cqw;align-items:center;font-size:max(16px,1.55cqw)}
@@ -256,7 +268,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .more{font-family:var(--jua);font-size:max(18px,2cqw);color:var(--deep)}
 .more.have{background:#FFF1B8;border-radius:9rem;padding:.4cqw 1.6cqw}
 
-/* ── 아빠랑 읽기 ── */
+
 .drside{display:flex;flex-direction:column;gap:1.8rem;min-height:0}
 .drtop{flex:1;min-height:0;display:flex;align-items:center;gap:2rem;background:#fff;border-radius:2.4rem;padding:1.6rem 2.4rem;box-shadow:0 .3rem 0 var(--shade);overflow:hidden}
 .drtop.im{flex-direction:column;justify-content:center;text-align:center;gap:1.4rem}
@@ -277,7 +289,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .drside>.pill{align-self:flex-end}
 .tellme{align-items:center;text-align:center}
 .tellme img{flex:0 1 auto;min-height:0;height:28rem;object-fit:contain;mix-blend-mode:multiply}
-/* 아빠와 5분 확인(어른이 읽는 칸: 넘치면 칸 안에서 내려 읽음) */
+
 .qcard{position:absolute;left:5rem;right:5rem;top:2.4rem;bottom:4rem;background:#fff;border-radius:2.4rem;padding:2.4rem 3.4rem 0;overflow-y:auto;display:flex;flex-direction:column;gap:1.2rem;font-size:max(16px,1.8rem);line-height:1.55;box-shadow:0 .3rem 0 var(--shade);-webkit-user-select:text;user-select:text}
 .qcard h2{font-size:max(22px,3rem);line-height:1.2}
 .qcard h2 small{font:700 max(16px,1.7rem) var(--pre);color:var(--deep);margin-left:.8rem}
@@ -300,7 +312,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .qres small{display:block;font-weight:700;color:var(--sub);font-size:max(16px,1.7rem)}
 .qres b{font-family:var(--jua);font-weight:400;font-size:max(20px,2.6rem)}
 
-/* ── 아빠 보기(어른 화면: 위아래로 내려 읽음, 폰으로 봐도 됨) ── */
+
 [data-screen=dad]{background:var(--wall)}
 [data-screen=dad] .top{left:max(16px,2.2rem);right:max(16px,2.2rem);top:max(12px,1.6rem);gap:14px}
 .dadwrap{position:absolute;inset:calc(max(12px,1.6rem) + max(48px,5rem)) 0 0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:16px 16px 48px;-webkit-user-select:text;user-select:text}
@@ -331,7 +343,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .gate div{display:flex;gap:12px;justify-content:center}
 .gate button{min-width:92px;min-height:60px;border-radius:20px;background:#fff;border:3px solid var(--accent);border-bottom-width:7px;font-family:var(--jua);font-size:26px}
 
-/* ── 세로로 들면 '돌려 주세요'(아빠가 폰으로 보는 아빠 보기·아빠랑 읽기·5분 확인은 세로로도 열림) ── */
+
 .turn{display:none}
 @media (orientation:portrait){
  html{font-size:min(calc(100vw/42),calc(100vh/84))}
@@ -352,7 +364,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
  .qcard h2 small{display:block;margin:.4rem 0 0}
  .dadin section{padding:18px 16px}
 }
-/* 낮은 화면(높이 500 아래): 말 줄이기 */
+
 @media (orientation:landscape) and (max-height:500px){
  .lhint{display:none}
  .road{bottom:max(15rem,76px)}
