@@ -186,6 +186,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .tell p{flex:1;font-family:var(--jua);font-size:max(20px,3.3rem);line-height:1.25;text-wrap:balance}
 .tell small{display:block;font:700 max(16px,1.8rem) var(--pre);color:var(--deep);margin-bottom:.3rem}
 .tell .pill{min-height:max(48px,7rem)}
+.tell .yel[data-a]{background:var(--yel);border:0;border-radius:99rem}
 .tell .yel{height:max(50px,8.4rem);padding:0 3.4rem;font-size:max(20px,3.2rem);flex:none}
 
 
