@@ -145,6 +145,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .ans.num.big{height:34rem;margin:auto 0}
 .ans.num.big [data-a]{font-size:11rem;border-radius:3rem}
 .ans.num.big.d3 [data-a]{font-size:8.2rem}
+.ans.num.big.d4 [data-a]{font-size:6.6rem}
 
 .disp{display:inline-grid;place-items:center;min-width:1.9em;height:1.35em;padding:0 .2em;border-radius:1.6rem;background:#fff;border:.4rem solid var(--yel);vertical-align:middle}
 .disp.ok{border-color:#3B9A58;background:#D9F2DD}
@@ -172,8 +173,14 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .tbl th{font-weight:800;font-size:max(16px,1.9rem);padding:1rem .2rem;background:#F4E1C2;line-height:1.25}
 .tbl td{font-family:var(--jua);font-size:max(34px,7rem);line-height:1.2;padding:1.2rem 0}
 .duo.d3{grid-template-columns:minmax(0,1.15fr) minmax(0,1.6fr)}
+.duo.d3:has(.t4){grid-template-columns:minmax(0,1.3fr) minmax(0,1.7fr);gap:2rem}
+.duo.d3:has(.t4) .pad{gap:.9rem}
 .tbl.t3{table-layout:fixed}
 .tbl.t3 td{font-size:max(30px,6rem)}
+.tbl.t4 th{font-size:max(16px,1.7rem);padding:1rem 0}.tbl.t4 td{font-size:max(26px,5.2rem)}
+.expr.ln2,.expr.pad1.ln2{white-space:pre-line;font-size:max(26px,4.9rem);line-height:1.5}
+.story.long{line-height:1.5}.story.long span{text-wrap:wrap}
+@media (max-height:500px){.story.long{line-height:1.36}.duo.d3:has(.t4) .pad{gap:.8rem}.duo.d3:has(.t4) .pad .fn{letter-spacing:-.06em}.tbl.t4 th{letter-spacing:-.08em;font-weight:600}}
 .tbl td+td,.tbl th+th{border-left:.2rem solid #DDBF95}
 .wide .padw>.disp{align-self:stretch;height:max(52px,9rem);min-width:0}
 
@@ -181,6 +188,7 @@ h1,h2,.jua{font-family:var(--jua);font-weight:400}
 .exw{position:absolute;left:11rem;right:11rem;top:1rem;bottom:3.2rem;display:flex;flex-direction:column;gap:1.6rem}
 .exw .expr{text-align:center;font-size:max(28px,5.4rem);letter-spacing:.03em}
 .exw .expr.w{font-family:var(--jua);font-size:max(22px,3.6rem);letter-spacing:0;line-height:1.5}
+.exw .expr.lg{font-size:max(22px,4.2rem)}
 .exw .expr em{font-style:normal;color:var(--ok)}
 .exw .pic{display:grid;place-items:center}
 .exw .sc{transform:translateY(-.4rem)}
